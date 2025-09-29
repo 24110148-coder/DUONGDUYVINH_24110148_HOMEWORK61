@@ -1,0 +1,13 @@
+Sprag Tonopah 25
+Tonopah WarmSpring 60
+Tonopah SilverPeak 40
+SilverPeak Manhattan 80
+SilverPeak Oasis 23
+SilverPeak Goldfield 20
+Oasis Lida 10
+Oasis Dyer 25
+Lida Dyer 30
+Lida Goldfield 70
+Goldfield Beatty 70
+GoldPoint Beatty 50
+Dyer GoldPoint 35
